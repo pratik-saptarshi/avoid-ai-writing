@@ -1,10 +1,10 @@
 ---
 name: avoid-ai-writing
-description: Audit and rewrite content to remove AI writing patterns ("AI-isms"). Use this skill when asked to "remove AI-isms," "clean up AI writing," "edit writing for AI patterns," "audit writing for AI tells," or "make this sound less like AI." Supports a detect-only mode, an edit-in-place mode for files, an optional voice profile (casual / professional / technical / warm / blunt), and an iterate-to-convergence pass.
+description: Audit content for AI writing patterns ("AI-isms") and report the findings — detect-only in this fork. Use this skill when asked to scan, audit, or flag writing for AI tells: "audit writing for AI tells," "scan this for AI patterns," "what AI patterns are in this," or when this skill is named explicitly. This fork never rewrites or edits text: for humanizing or de-AI rewriting of prose use the humanizer skill, and for ASD-STE100 / Simplified Technical English use the ste80-humanizer skill. The deterministic detector and the CI gate CLI remain fully functional.
 version: 3.39.1
 license: MIT
 fork_of: "conorbronsdon/avoid-ai-writing"
-fork_version: 2
+fork_version: 3
 compatibility: Any AI coding assistant that supports agentskills.io SKILL.md format (Claude Code, Cursor, VS Code Copilot, Hermes Agent, OpenHands, etc.) or OpenClaw. No external tools or APIs required.
 ---
 
